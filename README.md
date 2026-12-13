@@ -6,10 +6,10 @@
     <img height="20" src="https://img.shields.io/github/followers/balle-mech?label=follow&logo=github&style=flat" />
   </a>
   <a href="https://qiita.com/ballemech">
-    <img height="20" src="https://qiita-badge.apiapi.app/s/ballemech/posts.svg" />
+    <img height="20" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fqiita.com%2Fapi%2Fv2%2Fusers%2Fballemech&query=%24.items_count&label=Qiita%20posts&logo=qiita&logoColor=white&color=55C500&style=flat&cacheSeconds=86400" alt="Qiita posts" />
   </a>
   <a href="https://qiita.com/ballemech">
-    <img height="20" src="https://qiita-badge.apiapi.app/s/ballemech/contributions.svg" />
+    <img height="20" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fqiita.com%2Fapi%2Fv2%2Fusers%2Fballemech&query=%24.followers_count&label=Qiita%20followers&logo=qiita&logoColor=white&color=55C500&style=flat&cacheSeconds=86400" alt="Qiita followers" />
   </a>
 </p>
 
