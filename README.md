@@ -30,8 +30,8 @@
 <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=docker,githubactions,gitlab,raspberrypi,vscode,mac&perline=10" /></a>
 
 <!--START_SECTION:lapras-card-->
-<p ><a href="https://lapras.com/public/KKNCVCX" target="_blank" rel="noopener noreferrer"><img alt="KKNCVCXのLAPRASでのスコアは次の通りです: エンジニアリング: 3.4 / 5.0, ビジネス: 3.36 / 5.0, インフルエンス: 3.21 / 5.0." src="https://lapras-card-generator.vercel.app/api/svg?e=3.4&b=3.36&i=3.21&b1=%23020E27&b2=%230E5593&i1=%23030E21&i2=%231688BF&l=ja" width="400" ></a>  
-Last Updated on 12/30/2026, 5:38:52 AM</p>
+<p ><a href="https://lapras.com/public/KKNCVCX" target="_blank" rel="noopener noreferrer"><img alt="KKNCVCXのLAPRASでのスコアは次の通りです: エンジニアリング: 3.41 / 5.0, ビジネス: 3.36 / 5.0, インフルエンス: 3.21 / 5.0." src="https://lapras-card-generator.vercel.app/api/svg?e=3.41&b=3.36&i=3.21&b1=%23020E27&b2=%230E5593&i1=%23030E21&i2=%231688BF&l=ja" width="400" ></a>  
+Last Updated on 12/31/2026, 5:40:17 AM</p>
 <!--END_SECTION:lapras-card-->
 
 #### 📊 GitHub Stats
